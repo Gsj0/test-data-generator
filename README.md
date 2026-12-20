@@ -81,5 +81,8 @@ Seven invariants, and `node --test` runs the same properties as unit tests plus 
 
 ## Links
 
+- X post: https://x.com/usifZcs/status/2134587425137779056
+- Bluesky post: https://bsky.app/profile/usifz.bsky.social/post/3n53qymzlac26
+- Write-up: https://dev.to/usifz/my-test-data-generator-failed-its-own-checks-three-times-j45
 - Repository: https://github.com/Gsj0/test-data-generator
 - Tags: #QA #TestData #Testing #JavaScript
