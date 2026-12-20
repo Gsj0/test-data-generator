@@ -1,0 +1,1227 @@
+{
+  "meta": {
+    "seed": 20261220,
+    "rows": 100,
+    "invalidRequested": 0.3,
+    "invalidActual": 30
+  },
+  "bookings": [
+    {
+      "firstname": "Layla",
+      "lastname": "Ibrahim",
+      "email": "guest0.layla@example.test",
+      "totalprice": 811,
+      "depositpaid": false,
+      "checkin": "19-12-2026",
+      "checkout": "2027-02-20",
+      "additionalneeds": "Breakfast"
+    },
+    {
+      "firstname": "Yusuf",
+      "lastname": "زايد",
+      "email": "guest1.yusuf@example.test",
+      "totalprice": -289,
+      "depositpaid": true,
+      "checkin": "2027-08-03",
+      "checkout": "2027-08-09",
+      "additionalneeds": "مطار"
+    },
+    {
+      "firstname": "Nour",
+      "lastname": "Ibrahim",
+      "email": "guest2.nour@example.test",
+      "totalprice": 608,
+      "depositpaid": true,
+      "checkin": "2027-08-18",
+      "checkout": "2027-08-22",
+      "additionalneeds": "مطار"
+    },
+    {
+      "firstname": "هدى",
+      "lastname": "Fahmy",
+      "email": "guest3.guest@example.test",
+      "totalprice": 107,
+      "depositpaid": true,
+      "checkin": "2027-02-16",
+      "checkout": "2027-02-26",
+      "additionalneeds": "Crib"
+    },
+    {
+      "firstname": "Nour",
+      "lastname": "Fahmy",
+      "email": "guest4.nour@example.test",
+      "totalprice": 305,
+      "depositpaid": true,
+      "checkin": "2027-01-07",
+      "checkout": "2027-01-07",
+      "additionalneeds": "مطار"
+    },
+    {
+      "firstname": "أحمد",
+      "lastname": "زايد",
+      "email": "guest5.guest@example.test",
+      "totalprice": 605,
+      "depositpaid": true,
+      "checkin": "2027-08-15",
+      "checkout": "2027-08-27",
+      "additionalneeds": ""
+    },
+    {
+      "firstname": "Yusuf",
+      "lastname": "Adel",
+      "email": "guest6.yusuf@example.test",
+      "totalprice": 213,
+      "depositpaid": true,
+      "checkin": "2027-06-10",
+      "checkout": "2027-06-12",
+      "additionalneeds": "Breakfast"
+    },
+    {
+      "firstname": "Usif",
+      "lastname": "زايد",
+      "email": "guest7.usif@example.test",
+      "totalprice": 186,
+      "depositpaid": true,
+      "checkin": "2027-03-27",
+      "checkout": "2027-04-09",
+      "additionalneeds": "Airport pickup"
+    },
+    {
+      "firstname": "Yusuf",
+      "lastname": "Adel",
+      "email": "guest8.yusuf@example.test",
+      "totalprice": 230,
+      "depositpaid": true,
+      "checkin": "2027-04-11",
+      "checkout": "2027-04-19",
+      "additionalneeds": ""
+    },
+    {
+      "firstname": "Layla",
+      "lastname": "Adel",
+      "email": "guest9.layla@example.test",
+      "totalprice": 562,
+      "depositpaid": true,
+      "checkin": "2027-04-04",
+      "checkout": "2027-04-18",
+      "additionalneeds": "Airport pickup"
+    },
+    {
+      "firstname": "Mona",
+      "lastname": "زايد",
+      "email": "guest10.mona@example.test",
+      "totalprice": 581,
+      "depositpaid": false,
+      "checkin": "2027-04-09",
+      "checkout": "2027-04-22",
+      "additionalneeds": ""
+    },
+    {
+      "firstname": "Yusuf",
+      "lastname": "Fahmy",
+      "email": "guest11.yusuf@example.test",
+      "totalprice": 898,
+      "depositpaid": true,
+      "checkin": "2027-05-09",
+      "checkout": "2027-05-17",
+      "additionalneeds": "Crib"
+    },
+    {
+      "firstname": "Karim",
+      "lastname": "منصور",
+      "email": "guest12.karim@example.test",
+      "totalprice": 92,
+      "depositpaid": false,
+      "checkin": "2027-04-21",
+      "checkout": "2027-04-22",
+      "additionalneeds": "Late checkout"
+    },
+    {
+      "firstname": "Yusuf",
+      "lastname": "Hassan",
+      "email": "guest13.yusuf@example.test",
+      "totalprice": 607,
+      "depositpaid": true,
+      "checkin": "2027-02-06",
+      "checkout": "2027-02-13",
+      "additionalneeds": "Crib"
+    },
+    {
+      "firstname": "Mona",
+      "lastname": "Salem",
+      "email": "guest14.mona@example.test",
+      "totalprice": 569,
+      "depositpaid": true,
+      "checkin": "2027-01-22",
+      "checkout": "2027-01-25",
+      "additionalneeds": "Late checkout"
+    },
+    {
+      "firstname": "أحمد",
+      "lastname": "Ibrahim",
+      "email": "guest15.guest@example.test",
+      "totalprice": 857,
+      "depositpaid": false,
+      "checkin": "2027-07-01",
+      "checkout": "2027-07-03",
+      "additionalneeds": "Crib"
+    },
+    {
+      "firstname": "هدى",
+      "lastname": "Fahmy",
+      "email": "guest16.guest@example.test",
+      "totalprice": -328,
+      "depositpaid": false,
+      "checkin": "2027-04-15",
+      "checkout": "2027-04-29",
+      "additionalneeds": "Crib"
+    },
+    {
+      "firstname": "Nour",
+      "lastname": "Zac",
+      "email": "guest17.nour@example.test",
+      "totalprice": 614,
+      "depositpaid": true,
+      "checkin": "2027-07-25",
+      "checkout": "2027-07-30",
+      "additionalneeds": "مطار"
+    },
+    {
+      "firstname": "هدى",
+      "lastname": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "email": "guest18.guest@example.test",
+      "totalprice": 310,
+      "depositpaid": false,
+      "checkin": "2027-04-15",
+      "checkout": "2027-04-25",
+      "additionalneeds": "Late checkout"
+    },
+    {
+      "firstname": "Mona",
+      "lastname": "Ibrahim",
+      "email": "guest19.mona@example.test",
+      "totalprice": 851,
+      "depositpaid": true,
+      "checkin": "2027-05-09",
+      "checkout": "2027-05-09",
+      "additionalneeds": "Late checkout"
+    },
+    {
+      "firstname": "Yusuf",
+      "lastname": "Adel",
+      "email": "guest20.yusuf@example.test",
+      "totalprice": 477,
+      "depositpaid": false,
+      "checkin": "19-12-2026",
+      "checkout": "2027-10-09",
+      "additionalneeds": "Airport pickup"
+    },
+    {
+      "firstname": "Mona",
+      "lastname": "Zac",
+      "email": "guest21.mona@example.test",
+      "totalprice": 610,
+      "depositpaid": "yes",
+      "checkin": "2027-08-10",
+      "checkout": "2027-08-13",
+      "additionalneeds": "Breakfast"
+    },
+    {
+      "firstname": "Sara",
+      "lastname": "Zac",
+      "email": "guest22.sara@example.test",
+      "totalprice": 153,
+      "depositpaid": true,
+      "checkin": "2027-07-06",
+      "checkout": "2027-07-19",
+      "additionalneeds": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+    },
+    {
+      "firstname": "Nour",
+      "lastname": "Ibrahim",
+      "email": "guest23.nour@example.test",
+      "totalprice": -760,
+      "depositpaid": false,
+      "checkin": "2027-07-17",
+      "checkout": "2027-07-22",
+      "additionalneeds": "Crib"
+    },
+    {
+      "firstname": "أحمد",
+      "lastname": "Salem",
+      "email": "guest24.guest@example.test",
+      "totalprice": 291,
+      "depositpaid": false,
+      "checkin": "2027-09-21",
+      "checkout": "2027-09-29",
+      "additionalneeds": ""
+    },
+    {
+      "firstname": "Nour",
+      "lastname": "منصور",
+      "email": "guest25.nour@example.test",
+      "totalprice": 480,
+      "depositpaid": false,
+      "checkin": "2027-02-10",
+      "checkout": "2027-02-16",
+      "additionalneeds": ""
+    },
+    {
+      "firstname": "Layla",
+      "lastname": "منصور",
+      "email": "guest26.layla@example.test",
+      "totalprice": 786,
+      "depositpaid": true,
+      "checkin": "2027-02-19",
+      "checkout": "2027-02-24",
+      "additionalneeds": ""
+    },
+    {
+      "firstname": "Mona",
+      "lastname": "Hassan",
+      "email": "guest27.mona@example.test",
+      "totalprice": 801,
+      "depositpaid": false,
+      "checkin": "2027-04-20",
+      "checkout": "2027-04-26",
+      "additionalneeds": "مطار"
+    },
+    {
+      "firstname": "Nour",
+      "lastname": "Adel",
+      "email": "guest28.nour@example.test",
+      "totalprice": 330,
+      "depositpaid": false,
+      "checkin": "2027-10-10",
+      "checkout": "2027-10-18",
+      "additionalneeds": "Breakfast"
+    },
+    {
+      "firstname": "Omar",
+      "lastname": "منصور",
+      "email": "guest29.omar@example.test",
+      "totalprice": 409,
+      "depositpaid": true,
+      "checkin": "2027-09-10",
+      "checkout": "2027-09-20",
+      "additionalneeds": "مطار"
+    },
+    {
+      "firstname": "أحمد",
+      "lastname": "زايد",
+      "email": "guest30.guest@example.test",
+      "totalprice": 836,
+      "depositpaid": true,
+      "checkin": "2027-08-03",
+      "checkout": "2027-08-05",
+      "additionalneeds": "Crib"
+    },
+    {
+      "firstname": "Omar",
+      "lastname": "Ibrahim",
+      "email": "guest31.omar@example.test",
+      "totalprice": 155,
+      "depositpaid": true,
+      "checkin": "19-12-2026",
+      "checkout": "2027-10-04",
+      "additionalneeds": ""
+    },
+    {
+      "firstname": "أحمد",
+      "lastname": "Hassan",
+      "email": "guest32.guest@example.test",
+      "totalprice": 816,
+      "depositpaid": false,
+      "checkin": "2027-05-15",
+      "checkout": "2027-05-20",
+      "additionalneeds": ""
+    },
+    {
+      "firstname": "أحمد",
+      "lastname": "Adel",
+      "email": "guest33.guest@example.test",
+      "totalprice": -794,
+      "depositpaid": true,
+      "checkin": "2027-09-24",
+      "checkout": "2027-09-29",
+      "additionalneeds": "Late checkout"
+    },
+    {
+      "firstname": "",
+      "lastname": "Adel",
+      "email": "guest34.omar@example.test",
+      "totalprice": 381,
+      "depositpaid": false,
+      "checkin": "2027-07-12",
+      "checkout": "2027-07-14",
+      "additionalneeds": "Crib"
+    },
+    {
+      "firstname": "Nour",
+      "lastname": "منصور",
+      "email": "guest35.nour@example.test",
+      "totalprice": 256,
+      "depositpaid": true,
+      "checkin": "2027-01-12",
+      "checkout": "2027-01-21",
+      "additionalneeds": "Airport pickup"
+    },
+    {
+      "firstname": "Omar",
+      "lastname": "Ibrahim",
+      "email": "guest36.omar@example.test",
+      "totalprice": 186,
+      "depositpaid": true,
+      "checkin": "2027-06-28",
+      "checkout": "2027-07-08",
+      "additionalneeds": "Airport pickup"
+    },
+    {
+      "firstname": "هدى",
+      "lastname": "Ibrahim",
+      "email": "guest37.guest@example.test",
+      "totalprice": 179,
+      "depositpaid": true,
+      "checkin": "2027-03-26",
+      "checkout": "2027-04-07",
+      "additionalneeds": "مطار"
+    },
+    {
+      "firstname": "أحمد",
+      "lastname": "Ibrahim",
+      "email": "guest38.guest@example.test",
+      "totalprice": 722,
+      "depositpaid": true,
+      "checkin": "2027-03-19",
+      "checkout": "2027-03-22",
+      "additionalneeds": ""
+    },
+    {
+      "firstname": "Karim",
+      "lastname": "منصور",
+      "email": "guest39.karim@example.test",
+      "totalprice": 723,
+      "depositpaid": true,
+      "checkin": "2027-10-10",
+      "checkout": "2027-10-18",
+      "additionalneeds": "Airport pickup"
+    },
+    {
+      "firstname": "Mona",
+      "lastname": "Fahmy",
+      "email": "guest40.mona@example.test",
+      "totalprice": 691,
+      "depositpaid": true,
+      "checkin": "2027-03-25",
+      "checkout": "2027-04-03",
+      "additionalneeds": "Crib"
+    },
+    {
+      "firstname": "Mona",
+      "lastname": "Ibrahim",
+      "email": "guest41.mona@example.test",
+      "totalprice": 707,
+      "depositpaid": true,
+      "checkin": "2027-08-12",
+      "checkout": "2027-08-12",
+      "additionalneeds": "Crib"
+    },
+    {
+      "firstname": "Karim",
+      "lastname": "Adel",
+      "email": "guest42.karim@example.test",
+      "totalprice": 558,
+      "depositpaid": true,
+      "checkin": "2027-06-20",
+      "checkout": "2027-06-22",
+      "additionalneeds": ""
+    },
+    {
+      "firstname": "هدى",
+      "lastname": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "email": "guest43.guest@example.test",
+      "totalprice": 295,
+      "depositpaid": false,
+      "checkin": "2027-08-19",
+      "checkout": "2027-08-22",
+      "additionalneeds": ""
+    },
+    {
+      "firstname": "",
+      "lastname": "Ibrahim",
+      "email": "guest44.layla@example.test",
+      "totalprice": 110,
+      "depositpaid": true,
+      "checkin": "2027-06-21",
+      "checkout": "2027-06-22",
+      "additionalneeds": "Airport pickup"
+    },
+    {
+      "firstname": "Layla",
+      "lastname": "Zac",
+      "email": "guest45.layla@example.test",
+      "totalprice": 153,
+      "depositpaid": true,
+      "checkin": "2027-02-01",
+      "checkout": "2027-02-03",
+      "additionalneeds": "Breakfast"
+    },
+    {
+      "firstname": "هدى",
+      "lastname": "منصور",
+      "email": "guest46.guest@example.test",
+      "totalprice": 346,
+      "depositpaid": true,
+      "checkin": "2027-08-19",
+      "checkout": "2027-08-26",
+      "additionalneeds": "مطار"
+    },
+    {
+      "firstname": "أحمد",
+      "lastname": "Salem",
+      "email": "not-an-email-47",
+      "totalprice": 404,
+      "depositpaid": true,
+      "checkin": "2027-01-17",
+      "checkout": "2027-01-18",
+      "additionalneeds": "Airport pickup"
+    },
+    {
+      "firstname": "Omar",
+      "lastname": "Ibrahim",
+      "email": "guest48.omar@example.test",
+      "totalprice": 169,
+      "depositpaid": true,
+      "checkin": "2027-01-17",
+      "checkout": "2027-01-30",
+      "additionalneeds": ""
+    },
+    {
+      "firstname": "أحمد",
+      "lastname": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "email": "guest49.guest@example.test",
+      "totalprice": 181,
+      "depositpaid": false,
+      "checkin": "2027-06-20",
+      "checkout": "2027-07-03",
+      "additionalneeds": "Airport pickup"
+    },
+    {
+      "firstname": "Nour",
+      "lastname": "منصور",
+      "email": "guest50.nour@example.test",
+      "totalprice": 628,
+      "depositpaid": true,
+      "checkin": "2027-01-24",
+      "checkout": "2027-01-29",
+      "additionalneeds": "Breakfast"
+    },
+    {
+      "firstname": "Omar",
+      "lastname": "منصور",
+      "email": "guest51.omar@example.test",
+      "totalprice": 474,
+      "depositpaid": false,
+      "checkin": "19-12-2026",
+      "checkout": "2027-09-08",
+      "additionalneeds": "Crib"
+    },
+    {
+      "firstname": "Mona",
+      "lastname": "Hassan",
+      "email": "guest52.mona@example.test",
+      "totalprice": 332,
+      "depositpaid": false,
+      "checkin": "2027-01-01",
+      "checkout": "2027-01-01",
+      "additionalneeds": ""
+    },
+    {
+      "firstname": "Karim",
+      "lastname": "Zac",
+      "email": "guest53.karim@example.test",
+      "totalprice": 472,
+      "depositpaid": false,
+      "checkin": "2027-05-12",
+      "checkout": "2027-05-23",
+      "additionalneeds": "Breakfast"
+    },
+    {
+      "firstname": "Usif",
+      "lastname": "Hassan",
+      "email": "guest54.usif@example.test",
+      "totalprice": 685,
+      "depositpaid": true,
+      "checkin": "2027-04-01",
+      "checkout": "2027-04-07",
+      "additionalneeds": ""
+    },
+    {
+      "firstname": "Omar",
+      "lastname": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "email": "guest55.omar@example.test",
+      "totalprice": 264,
+      "depositpaid": false,
+      "checkin": "2027-09-11",
+      "checkout": "2027-09-15",
+      "additionalneeds": "Breakfast"
+    },
+    {
+      "firstname": "Karim",
+      "lastname": "Salem",
+      "email": "guest56.karim@example.test",
+      "totalprice": 781,
+      "depositpaid": true,
+      "checkin": "2027-09-27",
+      "checkout": "2027-09-28",
+      "additionalneeds": ""
+    },
+    {
+      "firstname": "Nour",
+      "lastname": "Salem",
+      "email": "guest57.nour@example.test",
+      "totalprice": -612,
+      "depositpaid": false,
+      "checkin": "2027-06-23",
+      "checkout": "2027-07-05",
+      "additionalneeds": "Late checkout"
+    },
+    {
+      "firstname": "Omar",
+      "lastname": "Zac",
+      "email": "guest58.omar@example.test",
+      "totalprice": 807,
+      "depositpaid": false,
+      "checkin": "2027-09-17",
+      "checkout": "2027-09-24",
+      "additionalneeds": "Airport pickup"
+    },
+    {
+      "firstname": "Yusuf",
+      "lastname": "Hassan",
+      "email": "guest59.yusuf@example.test",
+      "totalprice": 279,
+      "depositpaid": true,
+      "checkin": "2027-02-20",
+      "checkout": "2027-02-23",
+      "additionalneeds": "Crib"
+    },
+    {
+      "firstname": "أحمد",
+      "lastname": "Fahmy",
+      "email": "guest60.guest@example.test",
+      "totalprice": 314,
+      "depositpaid": true,
+      "checkin": "2027-07-23",
+      "checkout": "2027-07-25",
+      "additionalneeds": ""
+    },
+    {
+      "firstname": "Layla",
+      "lastname": "Zac",
+      "email": "guest61.layla@example.test",
+      "totalprice": 555,
+      "depositpaid": true,
+      "checkin": "19-12-2026",
+      "checkout": "2027-04-15",
+      "additionalneeds": "مطار"
+    },
+    {
+      "firstname": "Usif",
+      "lastname": "Zac",
+      "email": "not-an-email-62",
+      "totalprice": 524,
+      "depositpaid": true,
+      "checkin": "2027-01-27",
+      "checkout": "2027-02-07",
+      "additionalneeds": "مطار"
+    },
+    {
+      "firstname": "Nour",
+      "lastname": "منصور",
+      "email": "guest63.nour@example.test",
+      "totalprice": 895,
+      "depositpaid": false,
+      "checkin": "2027-09-28",
+      "checkout": "2027-10-11",
+      "additionalneeds": "Breakfast"
+    },
+    {
+      "firstname": "هدى",
+      "lastname": "منصور",
+      "email": "guest64.guest@example.test",
+      "totalprice": 382,
+      "depositpaid": true,
+      "checkin": "2027-06-06",
+      "checkout": "2027-06-11",
+      "additionalneeds": "مطار"
+    },
+    {
+      "firstname": "Mona",
+      "lastname": "Adel",
+      "email": "guest65.mona@example.test",
+      "totalprice": 556,
+      "depositpaid": true,
+      "checkin": "2027-06-02",
+      "checkout": "2027-06-04",
+      "additionalneeds": ""
+    },
+    {
+      "firstname": "هدى",
+      "lastname": "Fahmy",
+      "email": "guest66.guest@example.test",
+      "totalprice": 611,
+      "depositpaid": false,
+      "checkin": "2027-03-08",
+      "checkout": "2027-03-16",
+      "additionalneeds": "Crib"
+    },
+    {
+      "firstname": "هدى",
+      "lastname": "Adel",
+      "email": "guest67.guest@example.test",
+      "totalprice": 796,
+      "depositpaid": true,
+      "checkin": "2027-07-22",
+      "checkout": "2027-07-25",
+      "additionalneeds": "Crib"
+    },
+    {
+      "firstname": "Omar",
+      "lastname": "Adel",
+      "email": "not-an-email-68",
+      "totalprice": 370,
+      "depositpaid": true,
+      "checkin": "2027-09-17",
+      "checkout": "2027-09-20",
+      "additionalneeds": "مطار"
+    },
+    {
+      "firstname": "Nour",
+      "lastname": "Salem",
+      "email": "guest69.nour@example.test",
+      "totalprice": 577,
+      "depositpaid": true,
+      "checkin": "2027-07-12",
+      "checkout": "2027-07-18",
+      "additionalneeds": "مطار"
+    },
+    {
+      "firstname": "هدى",
+      "lastname": "Fahmy",
+      "email": "guest70.guest@example.test",
+      "totalprice": 781,
+      "depositpaid": false,
+      "checkin": "2027-07-01",
+      "checkout": "2027-07-15",
+      "additionalneeds": "مطار"
+    },
+    {
+      "firstname": "أحمد",
+      "lastname": "منصور",
+      "email": "guest71.guest@example.test",
+      "totalprice": 98,
+      "depositpaid": true,
+      "checkin": "2027-05-03",
+      "checkout": "2027-05-10",
+      "additionalneeds": "Breakfast"
+    },
+    {
+      "firstname": "Nour",
+      "lastname": "زايد",
+      "email": "guest72.nour@example.test",
+      "totalprice": 206,
+      "depositpaid": true,
+      "checkin": "2027-02-18",
+      "checkout": "2027-03-03",
+      "additionalneeds": ""
+    },
+    {
+      "firstname": "Karim",
+      "lastname": "Zac",
+      "email": "guest73.karim@example.test",
+      "totalprice": 163,
+      "depositpaid": false,
+      "checkin": "2027-01-16",
+      "checkout": "2027-01-30",
+      "additionalneeds": "مطار"
+    },
+    {
+      "firstname": "Mona",
+      "lastname": "Zac",
+      "email": "guest74.mona@example.test",
+      "totalprice": 738,
+      "depositpaid": false,
+      "checkin": "2027-06-11",
+      "checkout": "2027-06-12",
+      "additionalneeds": "Airport pickup"
+    },
+    {
+      "firstname": "Omar",
+      "lastname": "Adel",
+      "email": "guest75.omar@example.test",
+      "totalprice": 242,
+      "depositpaid": false,
+      "checkin": "2027-06-05",
+      "checkout": "2027-06-12",
+      "additionalneeds": "مطار"
+    },
+    {
+      "firstname": "Omar",
+      "lastname": "Adel",
+      "email": "guest76.omar@example.test",
+      "totalprice": 577,
+      "depositpaid": false,
+      "checkin": "2027-04-15",
+      "checkout": "2027-04-19",
+      "additionalneeds": "Late checkout"
+    },
+    {
+      "firstname": "Omar",
+      "lastname": "Zac",
+      "email": "guest77.omar@example.test",
+      "totalprice": 62,
+      "depositpaid": false,
+      "checkin": "2027-07-11",
+      "checkout": "2027-07-18",
+      "additionalneeds": "Crib"
+    },
+    {
+      "firstname": "",
+      "lastname": "Zac",
+      "email": "guest78.yusuf@example.test",
+      "totalprice": 189,
+      "depositpaid": true,
+      "checkin": "2027-05-26",
+      "checkout": "2027-06-08",
+      "additionalneeds": "مطار"
+    },
+    {
+      "firstname": "هدى",
+      "lastname": "Zac",
+      "email": "guest79.guest@example.test",
+      "totalprice": 734,
+      "depositpaid": false,
+      "checkin": "2027-02-24",
+      "checkout": "2027-03-05",
+      "additionalneeds": "Crib"
+    },
+    {
+      "firstname": "Omar",
+      "lastname": "Adel",
+      "email": "guest80.omar@example.test",
+      "totalprice": 188,
+      "depositpaid": false,
+      "checkin": "2027-04-15",
+      "checkout": "2027-04-17",
+      "additionalneeds": "Breakfast"
+    },
+    {
+      "firstname": "Karim",
+      "lastname": "Ibrahim",
+      "email": "guest81.karim@example.test",
+      "totalprice": 566,
+      "depositpaid": false,
+      "checkin": "2027-03-18",
+      "checkout": "2027-03-31",
+      "additionalneeds": "Breakfast"
+    },
+    {
+      "firstname": "هدى",
+      "lastname": "Ibrahim",
+      "email": "guest82.guest@example.test",
+      "totalprice": 636,
+      "depositpaid": true,
+      "checkin": "2027-01-18",
+      "checkout": "2027-01-23",
+      "additionalneeds": "Breakfast"
+    },
+    {
+      "firstname": "هدى",
+      "lastname": "منصور",
+      "email": "guest83.guest@example.test",
+      "totalprice": 187,
+      "depositpaid": false,
+      "checkin": "2027-08-05",
+      "checkout": "2027-08-07",
+      "additionalneeds": "Airport pickup"
+    },
+    {
+      "firstname": "Mona",
+      "lastname": "Zac",
+      "email": "guest84.mona@example.test",
+      "totalprice": 206,
+      "depositpaid": true,
+      "checkin": "2027-07-17",
+      "checkout": "2027-07-22",
+      "additionalneeds": "Breakfast"
+    },
+    {
+      "firstname": "Usif",
+      "lastname": "Adel",
+      "email": "guest85.usif@example.test",
+      "totalprice": 443,
+      "depositpaid": false,
+      "checkin": "2027-09-07",
+      "checkout": "2027-09-18",
+      "additionalneeds": "Crib"
+    },
+    {
+      "firstname": "Usif",
+      "lastname": "Hassan",
+      "email": "guest86.usif@example.test",
+      "totalprice": 456,
+      "depositpaid": false,
+      "checkin": "2027-09-29",
+      "checkout": "2027-09-30",
+      "additionalneeds": "Crib"
+    },
+    {
+      "firstname": "Omar",
+      "lastname": "Ibrahim",
+      "email": "guest87.omar@example.test",
+      "totalprice": 571,
+      "depositpaid": true,
+      "checkin": "2027-07-18",
+      "checkout": "2027-07-19",
+      "additionalneeds": "مطار"
+    },
+    {
+      "firstname": "Sara",
+      "lastname": "منصور",
+      "email": "guest88.sara@example.test",
+      "totalprice": 506,
+      "depositpaid": true,
+      "checkin": "2027-10-27",
+      "checkout": "2027-11-03",
+      "additionalneeds": "Breakfast"
+    },
+    {
+      "firstname": "Yusuf",
+      "lastname": "Zac",
+      "email": "guest89.yusuf@example.test",
+      "totalprice": 224,
+      "depositpaid": true,
+      "checkin": "2027-01-03",
+      "checkout": "2027-01-14",
+      "additionalneeds": "Late checkout"
+    },
+    {
+      "firstname": "أحمد",
+      "lastname": "زايد",
+      "email": "guest90.guest@example.test",
+      "totalprice": 113,
+      "depositpaid": true,
+      "checkin": "2027-09-16",
+      "checkout": "2027-09-23",
+      "additionalneeds": "Airport pickup"
+    },
+    {
+      "firstname": "Omar",
+      "lastname": "Salem",
+      "email": "guest91.omar@example.test",
+      "totalprice": 386,
+      "depositpaid": true,
+      "checkin": "2027-05-01",
+      "checkout": "2027-05-04",
+      "additionalneeds": "Breakfast"
+    },
+    {
+      "firstname": "Sara",
+      "lastname": "Fahmy",
+      "email": "guest92.sara@example.test",
+      "totalprice": 127,
+      "depositpaid": true,
+      "checkin": "2027-08-24",
+      "checkout": "2027-09-04",
+      "additionalneeds": "Late checkout"
+    },
+    {
+      "firstname": "Mona",
+      "lastname": "Fahmy",
+      "email": "guest93.mona@example.test",
+      "totalprice": 86,
+      "depositpaid": true,
+      "checkin": "2027-10-12",
+      "checkout": "2027-10-13",
+      "additionalneeds": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+    },
+    {
+      "firstname": "Usif",
+      "lastname": "زايد",
+      "email": "guest94.usif@example.test",
+      "totalprice": -873,
+      "depositpaid": false,
+      "checkin": "2027-09-26",
+      "checkout": "2027-10-06",
+      "additionalneeds": "مطار"
+    },
+    {
+      "firstname": "Sara",
+      "lastname": "Salem",
+      "email": "guest95.sara@example.test",
+      "totalprice": 653,
+      "depositpaid": true,
+      "checkin": "2027-08-16",
+      "checkout": "2027-08-22",
+      "additionalneeds": "Airport pickup"
+    },
+    {
+      "firstname": "Usif",
+      "lastname": "Ibrahim",
+      "email": "guest96.usif@example.test",
+      "totalprice": 157,
+      "depositpaid": true,
+      "checkin": "2027-07-26",
+      "checkout": "2027-08-06",
+      "additionalneeds": "Late checkout"
+    },
+    {
+      "firstname": "Omar",
+      "lastname": "Ibrahim",
+      "email": "guest97.omar@example.test",
+      "totalprice": 712,
+      "depositpaid": false,
+      "checkin": "2027-10-16",
+      "checkout": "2027-10-16",
+      "additionalneeds": "Late checkout"
+    },
+    {
+      "firstname": "Usif",
+      "lastname": "Fahmy",
+      "email": "guest98.usif@example.test",
+      "totalprice": 317,
+      "depositpaid": "yes",
+      "checkin": "2027-01-19",
+      "checkout": "2027-01-25",
+      "additionalneeds": "مطار"
+    },
+    {
+      "firstname": "هدى",
+      "lastname": "Ibrahim",
+      "email": "guest99.guest@example.test",
+      "totalprice": 883,
+      "depositpaid": true,
+      "checkin": "2027-09-02",
+      "checkout": "2027-09-07",
+      "additionalneeds": "Crib"
+    }
+  ],
+  "marked": [
+    {
+      "index": 0,
+      "rule": "checkin",
+      "rules": [
+        "checkin",
+        "checkout"
+      ]
+    },
+    {
+      "index": 1,
+      "rule": "totalprice",
+      "rules": [
+        "totalprice"
+      ]
+    },
+    {
+      "index": 4,
+      "rule": "checkout",
+      "rules": [
+        "checkout"
+      ]
+    },
+    {
+      "index": 16,
+      "rule": "totalprice",
+      "rules": [
+        "totalprice"
+      ]
+    },
+    {
+      "index": 18,
+      "rule": "lastname",
+      "rules": [
+        "lastname"
+      ]
+    },
+    {
+      "index": 19,
+      "rule": "checkout",
+      "rules": [
+        "checkout"
+      ]
+    },
+    {
+      "index": 20,
+      "rule": "checkin",
+      "rules": [
+        "checkin",
+        "checkout"
+      ]
+    },
+    {
+      "index": 21,
+      "rule": "depositpaid",
+      "rules": [
+        "depositpaid"
+      ]
+    },
+    {
+      "index": 22,
+      "rule": "additionalneeds",
+      "rules": [
+        "additionalneeds"
+      ]
+    },
+    {
+      "index": 23,
+      "rule": "totalprice",
+      "rules": [
+        "totalprice"
+      ]
+    },
+    {
+      "index": 31,
+      "rule": "checkin",
+      "rules": [
+        "checkin",
+        "checkout"
+      ]
+    },
+    {
+      "index": 33,
+      "rule": "totalprice",
+      "rules": [
+        "totalprice"
+      ]
+    },
+    {
+      "index": 34,
+      "rule": "firstname",
+      "rules": [
+        "firstname"
+      ]
+    },
+    {
+      "index": 41,
+      "rule": "checkout",
+      "rules": [
+        "checkout"
+      ]
+    },
+    {
+      "index": 43,
+      "rule": "lastname",
+      "rules": [
+        "lastname"
+      ]
+    },
+    {
+      "index": 44,
+      "rule": "firstname",
+      "rules": [
+        "firstname"
+      ]
+    },
+    {
+      "index": 47,
+      "rule": "email",
+      "rules": [
+        "email"
+      ]
+    },
+    {
+      "index": 49,
+      "rule": "lastname",
+      "rules": [
+        "lastname"
+      ]
+    },
+    {
+      "index": 51,
+      "rule": "checkin",
+      "rules": [
+        "checkin",
+        "checkout"
+      ]
+    },
+    {
+      "index": 52,
+      "rule": "checkout",
+      "rules": [
+        "checkout"
+      ]
+    },
+    {
+      "index": 55,
+      "rule": "lastname",
+      "rules": [
+        "lastname"
+      ]
+    },
+    {
+      "index": 57,
+      "rule": "totalprice",
+      "rules": [
+        "totalprice"
+      ]
+    },
+    {
+      "index": 61,
+      "rule": "checkin",
+      "rules": [
+        "checkin",
+        "checkout"
+      ]
+    },
+    {
+      "index": 62,
+      "rule": "email",
+      "rules": [
+        "email"
+      ]
+    },
+    {
+      "index": 68,
+      "rule": "email",
+      "rules": [
+        "email"
+      ]
+    },
+    {
+      "index": 78,
+      "rule": "firstname",
+      "rules": [
+        "firstname"
+      ]
+    },
+    {
+      "index": 93,
+      "rule": "additionalneeds",
+      "rules": [
+        "additionalneeds"
+      ]
+    },
+    {
+      "index": 94,
+      "rule": "totalprice",
+      "rules": [
+        "totalprice"
+      ]
+    },
+    {
+      "index": 97,
+      "rule": "checkout",
+      "rules": [
+        "checkout"
+      ]
+    },
+    {
+      "index": 98,
+      "rule": "depositpaid",
+      "rules": [
+        "depositpaid"
+      ]
+    }
+  ]
+}
