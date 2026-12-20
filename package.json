@@ -1,0 +1,12 @@
+{
+  "name": "test-data-generator",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A seeded test data generator with invariants that check the data it produces",
+  "scripts": {
+    "generate": "node src/cli.mjs --rows 100 --seed 20261220 --invalid 0.3 --out data/bookings.json",
+    "check": "node src/check.mjs data/bookings.json",
+    "test": "node --test test/*.test.mjs"
+  }
+}
